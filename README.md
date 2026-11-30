@@ -1,22 +1,18 @@
-<div align="center">
+ <div align="center">
 
-# GUSTAVO LEÃO
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0f1a,50:0c4a6e,100:06b6d4&height=180&section=header&text=GUSTAVO%20LE%C3%83O&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Software%20Engineering%20Student%20%C2%B7%20Front-end%20Developer&descAlignY=55&descSize=16" width="100%"/>
 
-### SOFTWARE ENGINEERING STUDENT · FRONT-END DEVELOPER · EXPANDING INTO BACK-END
+<br><br>
+
+### SOFTWARE ENGINEERING STUDENT · FRONT-END DEVELOPER · FULL-STACK DEVELOPMENT
 
 **Building ideas into software.**
 
 <br>
 
-<a href="https://gustavol.vercel.app">
-  <img src="https://img.shields.io/badge/PORTFOLIO-111111?style=for-the-badge&logo=vercel&logoColor=white">
-</a>
-<a href="https://www.linkedin.com/in/Gustavo-leaodev/">
-  <img src="https://img.shields.io/badge/LINKEDIN-111111?style=for-the-badge&logo=linkedin&logoColor=white">
-</a>
-<a href="https://github.com/G-Leao">
-  <img src="https://img.shields.io/badge/GITHUB-111111?style=for-the-badge&logo=github&logoColor=white">
-</a>
+<a href="https://gustavol.vercel.app"><img src="https://img.shields.io/badge/PORTFOLIO-0a0f1a?style=for-the-badge&logo=vercel&logoColor=06b6d4"/></a>
+<a href="https://www.linkedin.com/in/Gustavo-leaodev/"><img src="https://img.shields.io/badge/LINKEDIN-0a0f1a?style=for-the-badge&logo=linkedin&logoColor=06b6d4"/></a>
+<a href="https://github.com/G-Leao"><img src="https://img.shields.io/badge/GITHUB-0a0f1a?style=for-the-badge&logo=github&logoColor=06b6d4"/></a>
 
 </div>
 
@@ -24,8 +20,8 @@
 
 <div align="center">
 
-> **I don't want to just learn how software works.
-> I want to build it.**
+> **I don't want to just learn how software works.**  
+> **I want to build it.**
 
 </div>
 
@@ -33,192 +29,170 @@
 
 ## `01` — WHO I AM
 
-I'm **Gustavo Leão**, a Software Engineering student at UniCesumar with a practical foundation in **front-end development**, especially React. I'm now expanding into **back-end** by building real projects with APIs, databases and authentication, with the goal of becoming a full-stack engineer.
+I'm **Gustavo Leão**, a Software Engineering student at UniCesumar with a practical foundation in **front-end development**, especially React and JavaScript.
+
+I'm expanding my knowledge into **back-end development**, building applications with REST APIs, databases, authentication and full-stack architectures.
+
+I believe in learning by building: turning ideas into functional software, experimenting with technologies and continuously improving my engineering skills.
 
 | At a glance | |
 |---|---|
 | **Foundation** | React · JavaScript · HTML · CSS · Tailwind CSS |
-| **Expanding into** | Node.js · Express · Prisma · PostgreSQL |
-| **Featured project** | PUBLI-BUS, my first full-stack application (in development) |
-| **Looking for** | Software development internship |
+| **Back-end** | Node.js · Express · Prisma · PostgreSQL |
+| **Currently exploring** | TypeScript · API Architecture · Full Stack Development |
+| **Projects** | Web applications · SaaS concepts · Interactive experiences |
+| **Looking for** | Software Development Internship |
 
 ---
 
-## `02` — FEATURED PROJECT
+## `02` — FEATURED PROJECTS
 
 ### PUBLI-BUS
 
-**My first full-stack application, and where my back-end learning is happening.**
+**Full-stack advertising management platform**
 
-A web platform to manage advertising on public transport, connecting advertisers to ad spaces on buses and centralizing campaigns, media, metrics and reports.
+My first full-stack application, designed to connect advertisers to advertising spaces on public transportation.
 
 `React` `Vite` `Tailwind CSS` `Node.js` `Express` `Prisma` `PostgreSQL` `JWT` `Zod`
 
-* JWT authentication with role-based access (Admin / Operator / Advertiser)
-* Management of advertisers, companies, buses and ad spaces
-* Campaign creation with status control
-* Media upload with type and size validation
-* Metrics, reports and an administrative dashboard backed by real database data
-* REST API with a smoke-test suite
+- JWT authentication with role-based access (Admin / Operator / Advertiser).
+- Management of advertisers, companies, buses and advertising spaces.
+- Campaign creation and status management.
+- Media upload with file type and size validation.
+- Metrics, reports and administrative dashboard.
+- REST API with automated smoke tests.
 
 ```text
-React  →  REST API  →  Express  →  Prisma  →  PostgreSQL
+React → REST API → Express → Prisma → PostgreSQL
 ```
 
-**Status:** in development. Backend implemented and tested locally; deployment is the next step.
+### FINAN.LY
+
+**Full-stack personal finance management application**
+
+A financial management platform developed to organize financial information and provide a more structured way to understand personal finances.
+
+`React` `JavaScript` `Node.js` `Express` `Prisma` `PostgreSQL`
+
+- Front-end and back-end integration.
+- Database connectivity through Prisma.
+- Financial data management.
+- Full-stack application architecture.
+
+**Repository:** [Finan.ly](https://github.com/G-Leao/Finanly)
+
+### CRM DE VENDAS
+
+**Full-stack customer relationship management system**
+
+A CRM designed to help sales professionals organize customers, track commercial opportunities and monitor performance through a centralized dashboard.
+
+`React` `Vite` `TypeScript` `Node.js` `Express` `Prisma` `PostgreSQL`
+
+- Back-end connected to PostgreSQL.
+- Real database-driven dashboard indicators.
+- Customer and sales management architecture.
+- Commercial performance and goals tracking.
+- Planned authentication, reminders and opportunity management.
+
+**Repository:** [CRM de Vendas](https://github.com/G-Leao/CRM-de-Vendas)
+
+---
+
+## `03` — INTERACTIVE & CREATIVE PROJECTS
+
+### LUMEN LAB
+
+**An interactive laboratory for web animations and visual experiments.**
+
+A collection of 15 interactive experiences exploring WebGL2, GLSL shaders, Canvas and real-time visual effects.
+
+`HTML5` `CSS3` `JavaScript` `WebGL2` `GLSL` `Canvas API`
+
+- 15 interactive visual experiences.
+- Real-time playground editors.
+- Live parameter controls.
+- Shader and source code explorer.
+- Favorites system.
+- HTML export functionality.
+- LocalStorage persistence.
+
+**[EXPLORE LUMEN LAB](https://lumen-lab.vercel.app/)**
+
+### MERCÚRIO INTERACT
+
+**Exploring the intersection of particles, physics and interactive visuals.**
+
+An experimental collection of GPU-powered visual experiences focused on particle systems, motion and interactive physics.
+
+`JavaScript` `WebGL` `GPU Rendering` `Particle Systems` `Physics`
+
+- Liquid metal visual experiments.
+- Particle formations and dynamic drops.
+- Galaxy simulation.
+- Interactive timing challenge.
+- Real-time visual controls.
+- GPU-powered rendering experiments.
+
+**[EXPLORE MERCÚRIO](https://mercurio-interact.vercel.app/)**
+
+---
+
+## `04` — TECHNOLOGY STACK
 
 <div align="center">
 
-**[ VIEW REPOSITORY ](https://github.com/G-Leao/PUBLI-BUS)**
-
-</div>
-
----
-
-## `03` — SELECTED WORK
-
-### GITHUB DEV DASHBOARD
-
-**GitHub profile and repository analytics**
-
-React application that consumes the GitHub REST API to explore profiles and repositories. It includes an AI Reviewer in progress, built with Gemini through a server-side function so the API key never reaches the browser.
-
-`React` · `JavaScript` · `Vite` · `GitHub API` · `Gemini API` · `Vercel Functions`
-
-→ [View repository](https://github.com/G-Leao/Github-Dev-dashboard)
-
----
-
-### WATCH HUB
-
-**Interactive product platform**
-
-React application focused on componentization, routing and state management: product catalog, search and filters, pagination, favorites, comparison, dashboard and form validation.
-
-`React` · `JavaScript` · `Vite`
-
-→ [Live demo](https://watch-hub-nine.vercel.app/) · [Repository](https://github.com/G-Leao/watch-hub)
-
----
-
-### SISTEMA DE GESTÃO DE VENDAS
-
-**Business management dashboard**
-
-Web-based sales management system to track sales and visualize business metrics.
-
-`HTML` · `CSS` · `JavaScript` · `Chart.js`
-
-→ [Live demo](https://sistema-de-gestao-de-vendas-black.vercel.app/) · [Repository](https://github.com/G-Leao/Sistema-de-gestao-de-vendas)
-
----
-
-### MORE WORK
-
-| Project | What it is | Stack |
-|---|---|---|
-| **Bilobran & Palaci Advogados** | Institutional website for a law firm | HTML · CSS · JavaScript |
-| **AR Esportes** | Landing page for a judo academy ([repository](https://github.com/G-Leao/AR-esportes-Landing-Page)) | HTML · CSS · JavaScript |
-| **Catálogo Seiko** | Responsive digital product catalog ([repository](https://github.com/G-Leao/Catalogo_seiko_joalheria)) | HTML · CSS · JavaScript |
-
----
-
-## `04` — TECHNOLOGY
-
-**FRONT-END** · my foundation
+### FRONT-END
 
 <img src="https://skillicons.dev/icons?i=html,css,js,react,vite,tailwind" />
 
-**BACK-END & DATA** · being developed through hands-on projects
+### BACK-END & DATABASES
 
-<img src="https://skillicons.dev/icons?i=nodejs,express,postgres,prisma" />
+<img src="https://skillicons.dev/icons?i=nodejs,express,ts,postgres,prisma" />
 
-**TOOLS**
+### TOOLS & WORKFLOW
 
-<img src="https://skillicons.dev/icons?i=git,github,vercel" />
-
-**CURRENTLY EXPANDING** · especially TypeScript
-
-<img src="https://skillicons.dev/icons?i=ts,supabase" />
-
----
-
-## `05` — THE JOURNEY
-
-```text
-FRONT-END          React · JavaScript · real projects       [ foundation ]
-    ↓
-APIs               GitHub REST API · own REST API           [ practicing ]
-    ↓
-DATABASES & AUTH   PostgreSQL · Prisma · JWT                [ practicing ]
-    ↓
-BACK-END           Node.js · Express                        [ learning ]
-    ↓
-FULL-STACK                                                  [ goal ]
-```
-
-Next up: TypeScript, testing, deployment and software architecture.
-
-The goal isn't simply to learn more technologies. The goal is to understand **how software is designed, built, deployed and maintained.**
-
----
-
-## `06` — ENGINEERING MINDSET
-
-Good software is more than a working interface. It should be **readable, maintainable, accessible, responsive, scalable** and, most importantly, **useful.**
-
-```text
-LEARN → BUILD → BREAK → DEBUG → UNDERSTAND → IMPROVE → REPEAT
-```
-
-I'm somewhere in the middle of that loop, and that's exactly where I want to be.
-
----
-
-## `07` — EDUCATION
-
-### Engenharia de Software · UniCesumar
-
-`Java` · `C` · `C++` · `Data Structures` · `Databases` · `Software Engineering` · `Requirements Engineering`
-
----
-
-## `08` — CAREER
-
-I'm looking for an opportunity to start my professional journey in technology: a software development internship focused on **front-end and web development**, in an environment where I can contribute, learn from experienced developers and grow into back-end through real-world engineering problems.
-
----
-
-## `09` — LET'S CONNECT
-
-<div align="center">
-
-<a href="https://gustavol.vercel.app">
-<img src="https://img.shields.io/badge/PORTFOLIO-000000?style=for-the-badge&logo=vercel&logoColor=white">
-</a>
-
-<a href="https://www.linkedin.com/in/Gustavo-leaodev/">
-<img src="https://img.shields.io/badge/LINKEDIN-000000?style=for-the-badge&logo=linkedin&logoColor=white">
-</a>
-
-<a href="mailto:dev.g.leao@gmail.com">
-<img src="https://img.shields.io/badge/EMAIL-000000?style=for-the-badge&logo=gmail&logoColor=white">
-</a>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,vercel,postman" />
 
 </div>
 
 ---
 
+## `05` — GITHUB ACTIVITY
+
 <div align="center">
 
-### GUSTAVO LEÃO
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=G-Leao&show_icons=true&theme=transparent&hide_border=true&title_color=06b6d4&icon_color=06b6d4&text_color=cbd5e1&rank_icon=github" />
 
-**Software Engineering Student · Front-end Developer · Expanding into Back-end**
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=G-Leao&layout=compact&theme=transparent&hide_border=true&title_color=06b6d4&text_color=cbd5e1" />
 
-*Building what's next.*
+<img width="95%" src="https://streak-stats.demolab.com?user=G-Leao&theme=transparent&hide_border=true&ring=06b6d4&fire=06b6d4&currStreakLabel=06b6d4&sideLabels=cbd5e1&dates=94a3b8" />
 
-<br>
+</div>
 
-<img src="https://komarev.com/ghpvc/?username=G-Leao&style=flat-square&color=111111&label=PROFILE+VIEWS">
+---
+
+## `06` — CURRENT DIRECTION
+
+I'm continuously developing my skills in:
+
+- Full-stack application development.
+- REST API design and integration.
+- Database modeling and management.
+- Authentication and application security.
+- Scalable software architecture.
+- Interactive web technologies and visual experiences.
+
+**My goal is simple: become an engineer capable of turning complex ideas into real, useful and well-engineered software.**
+
+---
+
+<div align="center">
+
+### LET'S BUILD SOMETHING.
+
+<a href="https://gustavol.vercel.app">PORTFOLIO</a> · <a href="https://github.com/G-Leao">GITHUB</a> · <a href="https://www.linkedin.com/in/Gustavo-leaodev/">LINKEDIN</a>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,50:0c4a6e,100:0a0f1a&height=100&section=footer"/>
 
 </div>
