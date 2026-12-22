@@ -37,9 +37,9 @@ I believe in learning by building: turning ideas into functional software, exper
 
 | At a glance | |
 |---|---|
-| **Foundation** | React · JavaScript · HTML · CSS · Tailwind CSS |
+| **Foundation** | React · JavaScript · TypeScript in projects · HTML · CSS · Tailwind CSS |
 | **Back-end** | Node.js · Express · Prisma · PostgreSQL |
-| **Currently exploring** | TypeScript · API Architecture · Full Stack Development |
+| **Currently exploring** | API Architecture · Full Stack Development · Java with AI |
 | **Projects** | Web applications · SaaS concepts · Interactive experiences |
 | **Looking for** | Software Development Internship |
 
@@ -66,20 +66,22 @@ My first full-stack application, designed to connect advertisers to advertising 
 React → REST API → Express → Prisma → PostgreSQL
 ```
 
+**Repository:** [PUBLI-BUS](https://github.com/G-Leao/PUBLI-BUS)
+
 ### FINAN.LY
 
 **Full-stack personal finance management application**
 
 A financial management platform developed to organize financial information and provide a more structured way to understand personal finances.
 
-`React` `JavaScript` `Node.js` `Express` `Prisma` `PostgreSQL`
+`React` `TypeScript` `Tailwind CSS` `Node.js` `Express` `Prisma` `PostgreSQL`
 
-- Front-end and back-end integration.
-- Database connectivity through Prisma.
-- Financial data management.
-- Full-stack application architecture.
+- PDF bank statement import and transaction categorization.
+- Essential vs. non-essential spending analysis and financial goals.
+- AI-assisted analysis/chat, PWA support and CI.
+- Front-end, back-end and database integration through Prisma.
 
-**Repository:** [Finan.ly](https://github.com/G-Leao/Finanly)
+**Repository:** [Finan.ly](https://github.com/G-Leao/Finan.ly) · **Live demo:** [finan-ly.vercel.app](https://finan-ly.vercel.app/)
 
 ### CRM DE VENDAS
 
@@ -89,13 +91,10 @@ A CRM designed to help sales professionals organize customers, track commercial 
 
 `React` `Vite` `TypeScript` `Node.js` `Express` `Prisma` `PostgreSQL`
 
-- Back-end connected to PostgreSQL.
-- Real database-driven dashboard indicators.
-- Customer and sales management architecture.
-- Commercial performance and goals tracking.
-- Planned authentication, reminders and opportunity management.
+- Project in development: structure, environment and initial data modeling in place.
+- Planned: authentication, dashboard, customer management, goals, calendar, reminders and opportunity management.
 
-**Repository:** [CRM de Vendas](https://github.com/G-Leao/CRM-de-Vendas)
+**Repository:** [CRM de Vendas](https://github.com/G-Leao/Crm-Vendas)
 
 ---
 
@@ -105,11 +104,11 @@ A CRM designed to help sales professionals organize customers, track commercial 
 
 **An interactive laboratory for web animations and visual experiments.**
 
-A collection of 15 interactive experiences exploring WebGL2, GLSL shaders, Canvas and real-time visual effects.
+A collection of 36 interactive experiences exploring WebGL2, GLSL shaders, Canvas and real-time visual effects.
 
 `HTML5` `CSS3` `JavaScript` `WebGL2` `GLSL` `Canvas API`
 
-- 15 interactive visual experiences.
+- 36 interactive visual experiences, with zero dependencies.
 - Real-time playground editors.
 - Live parameter controls.
 - Shader and source code explorer.
@@ -117,7 +116,7 @@ A collection of 15 interactive experiences exploring WebGL2, GLSL shaders, Canva
 - HTML export functionality.
 - LocalStorage persistence.
 
-**[EXPLORE LUMEN LAB](https://lumen-lab.vercel.app/)**
+**[EXPLORE LUMEN LAB](https://lumen-lab-six.vercel.app/)** · **Repository:** [LuMen](https://github.com/G-Leao/LuMen)
 
 ### MERCÚRIO INTERACT
 
