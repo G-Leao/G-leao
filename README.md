@@ -94,7 +94,7 @@ A CRM designed to help sales professionals organize customers, track commercial 
 - Authentication with account recovery, commercial dashboard and customer management with detail pages.
 - Attendances, opportunities, sales, goals, agenda and reports, with performance indicators.
 
-**Repository:** [CRM de Vendas](https://github.com/G-Leao/Crm-Vendas) · **Live demo:** [crm-vendas-virid.vercel.app](https://crm-vendas-virid.vercel.app/)
+**Repository:** [CRM de Vendas](https://github.com/G-Leao/Crm-Vendas) · **Live demo:** [crm-vendas-virid.vercel.app](https://crm-vendas-virid.vercel.app/) · Demo account: `demo@crmvendas.dev` / `Demo@2026`
 
 ---
 
