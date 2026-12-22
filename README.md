@@ -91,10 +91,10 @@ A CRM designed to help sales professionals organize customers, track commercial 
 
 `React` `Vite` `TypeScript` `Node.js` `Express` `Prisma` `PostgreSQL`
 
-- Project in development: structure, environment and initial data modeling in place.
-- Planned: authentication, dashboard, customer management, goals, calendar, reminders and opportunity management.
+- Authentication with account recovery, commercial dashboard and customer management with detail pages.
+- Attendances, opportunities, sales, goals, agenda and reports, with performance indicators.
 
-**Repository:** [CRM de Vendas](https://github.com/G-Leao/Crm-Vendas)
+**Repository:** [CRM de Vendas](https://github.com/G-Leao/Crm-Vendas) · **Live demo:** [crm-vendas-virid.vercel.app](https://crm-vendas-virid.vercel.app/)
 
 ---
 
