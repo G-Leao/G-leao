@@ -96,6 +96,21 @@ A CRM designed to help sales professionals organize customers, track commercial 
 
 **Repository:** [CRM de Vendas](https://github.com/G-Leao/Crm-Vendas) · **Live demo:** [crm-vendas-virid.vercel.app](https://crm-vendas-virid.vercel.app/) · Demo account: `demo@crmvendas.dev` / `Demo@2026`
 
+### EQUINOS
+
+**AI-powered horse photo analysis (mobile-first PWA)**
+
+Full-stack MVP where the user uploads or takes a photo of a horse and a vision model returns a structured analysis: apparent identification, body condition score (1–9), conformation and posture of visible regions, attention points and next steps — saved to the user's history.
+
+`React` `Vite` `Tailwind CSS` `Node.js` `Express` `Prisma` `PostgreSQL` `Zod` `JWT` `Anthropic Vision API` `S3`
+
+- Image validation by magic bytes and size limits before any AI call.
+- Structured AI output via tool use, validated on the server.
+- JWT sessions with refresh token, rate limiting and role-based team access.
+- Photo storage on S3-compatible storage with local disk fallback.
+
+*Private repository — available on request.*
+
 ---
 
 ## `03` — INTERACTIVE & CREATIVE PROJECTS
