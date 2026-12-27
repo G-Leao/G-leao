@@ -146,9 +146,9 @@ Planning, workouts and habits turned into missions, XP, levels and ranks, with a
 
 ### WATCHHUB
 
-**Luxury watch catalog — 126 references, 56 manufactures**
+**Luxury watch catalog — 186 references, 65 manufactures**
 
-Curated catalog with official brand photos (120 of 126, credited per sheet), technical sheets 94% complete in the core fields, comparator for up to 3 references, filters by complication and a wishlist. Nothing is invented: unknown fields show as unavailable.
+Curated catalog with official brand photos (169 of 186, credited per sheet), technical sheets 93% complete in the core fields, comparator for up to 3 references, filters by complication and a wishlist. Nothing is invented: unknown fields show as unavailable.
 
 `React` `Vite` `React Router` `LocalStorage`
 
